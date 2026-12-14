@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+xmlns:android="http://schemas.android.com/apk/res/android"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:orientation="vertical"
+android:padding="20dp">
+
+
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Taarifa za Mteja"
+    android:textSize="24sp"/>
+
+
+<TextView
+
+    android:id="@+id/orderSummaryText"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:textSize="18sp"
+    android:paddingBottom="16dp"/>
+
+
+<EditText
+    android:id="@+id/nameInput"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="Jina lako"/>
+
+<EditText
+    android:id="@+id/phoneInput"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="Namba ya simu"/>
+
+<EditText
+    android:id="@+id/addressInput"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="Anwani"/>
+
+<Button
+    android:id="@+id/confirmBtn"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Thibitisha Oda"/>
+
+</LinearLayout>

@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">FloraShopApp</string>
+    <string name="welcome_message">Karibu Flora Shop!</string>
+    <string name="show_products">Onyesha Bidhaa</string>
+    <string name="view_cart">Angalia Kikapu</string>
+    <string name="viewing_products">Unaona bidhaa 🛒</string>
+    <string name="cart_message">Hiki ni kikapu chako 🧺</string>
+</resources>
